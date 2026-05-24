@@ -1,3 +1,7 @@
 #include <print>
+#include <curses.h>
 
-auto main() -> int { std::println("Hello world"); }
+auto main() -> int {
+  initscr();
+  endwin();
+}
