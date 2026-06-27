@@ -8,5 +8,9 @@ class Recipe(ConanFile):
     def requirements(self):
         self.requires("ncurses/6.5")
 
+    def configure(self):
+        self.options["ncurses"].with_terminfo_dirs = "/usr/share/terminfo"
+
     def layout(self):
         cmake_layout(self)
+
